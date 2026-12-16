@@ -40,4 +40,25 @@ terraform destroy    # delete everything afterwards to avoid AWS charges
 
 ## Screenshots
 
-Screenshots of `terraform apply` and the resources in the AWS Console are in the [`screenshots/`](screenshots/) folder.
+Deployed in region `ap-southeast-2` (Sydney) from AWS CloudShell.
+
+### 1. terraform init
+![terraform init](screenshots/01-terraform-init.jpg)
+
+### 2. terraform plan (11 to add)
+![terraform plan](screenshots/02-terraform-plan.jpg)
+
+### 3. terraform apply: Apply complete! Resources: 11 added
+![terraform apply](screenshots/03-terraform-apply-complete.jpg)
+
+### 4. terraform output and terraform state list
+![terraform output](screenshots/04-terraform-output.jpg)
+
+### 5. EC2 instance running (AWS Console)
+![EC2 instance](screenshots/05-aws-ec2-instance.jpg)
+
+### 6. MySQL RDS instance available (AWS Console)
+![RDS MySQL](screenshots/06-aws-rds-mysql.jpg)
+
+### 7. S3 bucket with hello.txt (AWS Console)
+![S3 bucket](screenshots/07-aws-s3-bucket.jpg)
